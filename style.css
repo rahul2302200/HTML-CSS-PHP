@@ -1,0 +1,40 @@
+body{
+
+}
+
+#h1{
+	font-size: 40px;
+	color: brown;
+	border-bottom:brown dotted;
+	text-align: center;
+	font-family: sans-serif,Arial,Georgia;
+}
+.h3{
+	font-size: 20px;
+	color: brown;
+	text-align: center;
+
+}
+
+#Tea{
+	background-color: orange;
+	width: 350px;
+	height: 370px;
+}
+#Vada{
+	background-color: lightgreen;
+	width: 350px;
+	height: 370px;
+}
+
+.img{
+	width: 80%;
+	height: 80%;
+	border:black double 6px ;
+	margin-left: 28px;
+	padding-top: 0px;
+}
+
+table,th,td{
+	border: black inset 2px;
+}
